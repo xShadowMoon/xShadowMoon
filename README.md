@@ -15,10 +15,10 @@
 
 | Project | What it does | Link |
 | :--- | :--- | :--- |
-| **[PetitPlanet-TileArt](https://github.com/xShadowMoon/PetitPlanet-TileArt)** | Turn any picture into in-game path-tile & flower-bed blueprints for *Petit Planet*, with a Windows overlay app. | [Try Online ↗](https://xshadowmoon.github.io/PetitPlanet-TileArt/) |
-| **[Slime Mimic](https://github.com/xShadowMoon/slime-mimic)** | Pixel-art action game where you devour monsters to copy their abilities, built with Godot and playable in the browser. | [Play Now ↗](https://xshadowmoon.github.io/slime-mimic/) |
-| **[Danmist](https://github.com/xShadowMoon/Danmist)** | Local danmaku dashboard and customizable OBS overlay built for Bilibili Live streamers. | [Repo ↗](https://github.com/xShadowMoon/Danmist) |
-| **[Usage Pet](https://github.com/xShadowMoon/usage-pet)** | Lightweight desktop pet & real-time AI quota HUD for Claude Code, Codex, Gemini, DeepSeek & more (100% local, zero telemetry). | [Repo ↗](https://github.com/xShadowMoon/usage-pet) |
+| **[PetitPlanet-TileArt](https://github.com/xShadowMoon/PetitPlanet-TileArt)** | Turn any picture into in-game path-tile & flower-bed blueprints for *Petit Planet*, with a Windows overlay app. | [Demo&nbsp;↗](https://xshadowmoon.github.io/PetitPlanet-TileArt/) |
+| **[Slime Mimic](https://github.com/xShadowMoon/slime-mimic)** | Pixel-art action game where you devour monsters to copy their abilities, built with Godot and playable in the browser. | [Play&nbsp;↗](https://xshadowmoon.github.io/slime-mimic/) |
+| **[Danmist](https://github.com/xShadowMoon/Danmist)** | Local danmaku dashboard and customizable OBS overlay built for Bilibili Live streamers. | [Repo&nbsp;↗](https://github.com/xShadowMoon/Danmist) |
+| **[Usage Pet](https://github.com/xShadowMoon/usage-pet)** | Lightweight desktop pet & real-time AI quota HUD for Claude Code, Codex, Gemini, DeepSeek & more (100% local, zero telemetry). | [Repo&nbsp;↗](https://github.com/xShadowMoon/usage-pet) |
 
 ### More Open-Source Utilities · 其他小工具
 
